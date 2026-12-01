@@ -18,6 +18,7 @@ class ShopMediator:
     def warehouse_is_full(self) -> bool: return self._main.is_full()
     def find_product(self, product_id: int): return self._main.find_by_id(product_id)
     def add_product(self, product): self._main.add_product(product)
+    def remove_product(self, product_id: int): self._main.remove_by_id(product_id)
 
 
     def _source_target(self, to_reserve: bool):

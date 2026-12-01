@@ -72,7 +72,7 @@ class RemoveProductCommand(Command):
             ProductExistsHandler("product_id"),
         ).handle(ctx)
 
-        self._mediator._main.remove_by_id(self._product_id)
+        self._mediator.remove_product(self._product_id)
 
 class MoveProductCommand(Command):
     def __init__(self, mediator: ShopMediator, product_id: int, to_reserve=True):
